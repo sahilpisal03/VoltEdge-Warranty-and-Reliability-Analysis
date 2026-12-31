@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64" width="260" height="64" role="img" aria-label="VoltEdge Reliability Intelligence">
+  <!-- Minimal circuit-breaker silhouette + pulse mark (inspired by original VoltEdge breaker logo) -->
+  <g transform="translate(6,6)">
+    <!-- Breaker body -->
+    <rect x="10" y="2" width="32" height="48" rx="4" fill="#142B45"/>
+    <!-- Side toggle tab -->
+    <path d="M42 18 L49 21 L49 31 L42 34 Z" fill="#1F4565"/>
+    <!-- Terminal holes -->
+    <circle cx="26" cy="9" r="3" fill="#F4F6F9"/>
+    <circle cx="26" cy="43" r="3" fill="#F4F6F9"/>
+    <!-- Electrical pulse / lightning diagonal accent -->
+    <path d="M18 29 L27 14 L25 25 L35 23 L22 40 L25 29 Z" fill="#16B8A6"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="68" y="34" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.5" fill="#142B45">Volt<tspan fill="#16B8A6">Edge</tspan></text>
+  <text x="69" y="49" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="600" letter-spacing="1.8" fill="#64748B">RELIABILITY INTELLIGENCE</text>
+</svg>
