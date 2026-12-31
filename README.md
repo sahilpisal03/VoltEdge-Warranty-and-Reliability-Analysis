@@ -1,4 +1,4 @@
-[Voltage Logo](./app/assets/logo.svg)
+![Voltage Logo](./app/assets/logo.svg)
 
 # VoltEdge — Reliability Intelligence Platform
 
@@ -8,7 +8,7 @@ A synthetic-data reliability analytics and quality-engineering portfolio project
 
 ## Live dashboard and project overview
 
-- **Dashboard overview:** [Dashboard Overview](./docs/dashboard-overview.jpg)
+- **Dashboard overview:** ![Dashboard Overview](./docs/dashboard-overview.jpg)
 - **Live dashboard:** [[Dashboard Link](https://voltedge-reliability-dashboard.streamlit.app/)]
 - **Source repository:** [[Github Link](https://github.com/sahilpisal03/VoltEdge-Warranty-and-Reliability-Analysis/tree/main)]
 
